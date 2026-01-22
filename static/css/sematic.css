@@ -1,0 +1,40 @@
+body {
+    font-family: cursive;
+    margin: 0;
+}
+header {
+    background-color: burlywood;
+    text-align: center;
+}
+nav ul {
+    list-style: none;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+    ;
+}
+nav ul li a {
+    text-decoration: none;
+    color: blueviolet;
+    padding: 5px;
+    border: radius 5px; 
+
+}
+nav ul a:hover {
+    color: chartreuse;
+    background-color: blue;
+}
+section {
+
+}
+header {
+color: blanchedalmond;
+}
+footer {
+    background-color: blue;
+    text-align: center;
+    padding:10px ;
+    color: red;
+}
+    
