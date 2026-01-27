@@ -1,0 +1,26 @@
+body { background-color: #d5e0d9
+}
+
+
+Title
+@media( max-width: 760px){
+    body{background-color: greenyellow}
+}
+
+
+#safari{
+    text-align: center;
+}
+#services{
+    padding: 20px;
+    display: flex;
+}
+.dev{
+    background-color: white;
+    border: #222222;
+    border-radius: 2px;
+       margin: 10px;
+    text-align: center;
+flex: 1;
+}
+
